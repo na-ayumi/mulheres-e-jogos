@@ -5,7 +5,7 @@ from google.oauth2 import service_account
 
 
 st.title("Mulheres e Jogos")
-
+st.markdown("**Para acessar o contéudo, clique no menu de navegação na lateral.**")
 # Firebase
 creds = service_account.Credentials.from_service_account_info(st.secrets["firebase"])
 db = firestore.Client(credentials=creds)
