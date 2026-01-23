@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "techschool-mulheres",
+  "private_key_id": "a4c531887f438a4da71a0442e78d712d783a4f5e",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQCPPStJxL+ji0ek\nwZHqIkkYDyMYb7Xoyr+MiIZ74C8D3to3EvcZ2KEnO9OFrWPxKIRoJj4xDvfbanSn\nOuyd+3STMQSVnx+6ZUaN+GidpdxPzbJfBYEhicm4MPj+zLoLTjhorwTdlT9ngHYr\n68muxqQatX0AvpbrBohFB/jAmXc97hpLyxDO8OK0LhzmedZKx+yaQkSGTnRLUiDb\nSLYgZaoJn1+FL4uQ66JnGWFO0jJQarW+S6zq0b1dfgE6nbLPJ2BKLvv39aeKac+W\nyG5eOf/fu+df3c5smDhJfTEp7zEy1w95vPJkjI+C4BQdD2c4SazazNUNexMPjNfe\nsYwL6N9rAgMBAAECggEAEUxPTnzSseLvl3+C6hYS4rNtRxWyj7bwc/3G0+3qb5q5\nmp4RNk9Zgt3wOPwMDkMY3mUD7LPEjfxoswtkKN4FoYLxbUpGsCFr6Fg/9g3iMccD\nDAOjqRO1Ryeu4kKCEzxyhn3gZgwQmKTEYKB8fj1h8xHI006w9hgXW9LPIR9HbbSF\nukP4hOKEdh5FTIbizdiJSNdqC0cq1eAWvuAILlYg3QwQK31o5frwOZ9Jou+Akd50\nj/1Q6QvVt0tRwQ2YjZDjwwdCnEslh6gslmI7SRhDV6wLzxNWk2EGtXbM9QyhGv4/\n0D4u/pMDcziNKpuyilefbbsmCvEOwuH6s0ebYnbCFQKBgQDByywV8EH/ogf+ashp\nTLRNlX5lmw4GVJNEIJRBlAXJtSTY/xEJGbDPZ1Wsu3+Z+bDll7/b19a2m7YeIdvk\nAVjzY4FHzFpuZpnO7tvbVrxdqAgPMwfkXtwykEhyc6cBbaA59bT1T2pdEmgrUvlX\nPVddg+f3QT6vxtjDeTcE5+xZzQKBgQC9N7UYX7FZqXiBmNB7q4DVCjV9HZMiQeMV\n4qSSW/Foxk40ceqt5LWFXhFkMG/2/Idv19IXSPEBxYP97nxwZdU9XypgMv0wFuZk\n4JE5gIK2xn8GR62CdaRHHFAcqjr8C68aAgzVMSUK6+ZGx+QdqUSzqhGG5e5pdsWo\nKMnE/9oGFwKBgESwO88G2o2+I7E0rhZMnrfFHgjrfXwW7B/AoGviCG8nKolTVvlv\nxrCswrw3tRGhY+bs8477oNoWtOVXQPY+2AVkpoUJVKA+85NaLElBJADaNwkUIF78\nlHXDmDog7ffeoGUKxvoQDPYyOQPqJACc+GNoBocn9A0foOMgCrVNcwOdAoGAF/GF\nq/jn80WbpyKUNyIDonGxRQzKAoq91pYgZxjVWoHFgaNso+aOBbtajggHEwTvinqP\n7jxfqu64fhiAjKSGMEbrkNLC8SPksZ0tI06cu84wYrYNQbXrPMhbZtUvs5cy6CKc\nRxn56wDg2dIPjqVNuUJrB1vvKE9MQbQvnAsYJq8CgYEAqH9pzX+KzTRVbMPSEQAV\nIuD3sr/iVPuZnhqCCivMHGRtezllgZSHqf5uBOusTR0tReJPRWG6XEGSrKmevU05\nckat3RJZtJhXOpu7XCRthhGUOvpcTlexgWEeNTTWZJ3M+CPnW6ega3qAFXz5Xirb\nxdt06l2KLNj2tHCeUC1XZsM=\n-----END PRIVATE KEY-----\n",
+  "client_email": "firebase-adminsdk-fbsvc@techschool-mulheres.iam.gserviceaccount.com",
+  "client_id": "114552576362322723577",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/firebase-adminsdk-fbsvc%40techschool-mulheres.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
