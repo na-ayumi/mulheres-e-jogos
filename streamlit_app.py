@@ -5,8 +5,7 @@ from streamlit_lottie import st_lottie
 from google.cloud import firestore
 from google.oauth2 import service_account
 
-creds = service_account.Credentials.from_service_account_info(st.secrets["firebase"])
-db = firestore.Client(credentials=creds)
+db = firestore.Client.from_service_account_json("firebase.json")
 
 def carrgarAnimacao(url: str):
     requisicao = requests.get(url)

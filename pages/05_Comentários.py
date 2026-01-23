@@ -2,10 +2,7 @@ import streamlit as st
 from google.cloud import firestore
 from google.oauth2 import service_account
 
-
-
-creds = service_account.Credentials.from_service_account_info(st.secrets["firebase"])
-db = firestore.Client(credentials=creds)
+db = firestore.Client.from_service_account_json("firebase.json")
 
 st.title("Comentários")
 st.markdown("Este espaço foi criado para que você possa compartilhar **relatos, opiniões e recomendações sobre jogos, experiências e vivências dentro do universo gamer.** " \
