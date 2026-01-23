@@ -2,14 +2,17 @@ import streamlit as st
 from google.cloud import firestore
 from google.oauth2 import service_account
 
-if "logado" not in st.session_state or not st.session_state["logado"]:
-    st.error("Você precisa estar logado para acessar esta página.")
 
 
 creds = service_account.Credentials.from_service_account_info(st.secrets["firebase"])
 db = firestore.Client(credentials=creds)
 
 st.title("Comentários")
+st.markdown("Este espaço foi criado para que você possa compartilhar **relatos, opiniões e recomendações sobre jogos, experiências e vivências dentro do universo gamer.** " \
+"Aqui, cada comentário contribui para a construção de um ambiente mais diverso, respeitoso e representativo, onde diferentes vozes podem ser ouvidas.")
+
+if "logado" not in st.session_state or not st.session_state["logado"]:
+    st.error("Você precisa estar logado para acessar esta página.")
 
 comentario = st.text_area("Escreva seu comentário")
 

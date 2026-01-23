@@ -1,6 +1,22 @@
 import streamlit as st
+import requests
+
+def carrgarAnimacao(url: str):
+    requisicao = requests.get(url)
+    if requisicao.status_code != 200:
+        return None
+    return requisicao.json()
+
+url_animacao = "https://lottie.host/e6d3a3e7-9a68-47a6-8c91-a472dd99ec92/HliseVokgy.json"
+animacao = carrgarAnimacao(url_animacao)
+
 
 st.title("Mulheres e Jogos")
+
+colunas = st.columns(3)
+
+with colunas[1]:
+    st.lottie(animacao, key="mulheres", width = 300)
 
 st.markdown("Em 2025, a **Pesquisa Game Brasil** revelou que as mulheres são a maioria entre os jogadores de jogos digitais, representando **53,2%** do público. Entretanto, mesmo sendo maioria, elas ainda encontram diversas dificuldades para entrar e permanecer no universo dos jogos eletrônicos devido ao machismo presente na cultura gamer.")
 st.markdown("Os jogos eletrônicos são frequentemente associados à figura masculina, e a indústria continua, em grande parte, produzindo conteúdos voltados prioritariamente para esse público. Como consequência, a falta de representatividade feminina nos personagens acaba afastando muitas jogadoras. Além de a presença feminina ser menor, quando existe, ela costuma ser marcada pela hipersexualização e pela objetificação, com personagens criadas para agradar ao olhar masculino, reforçando estereótipos e limitando a identificação das mulheres com os jogos.")
