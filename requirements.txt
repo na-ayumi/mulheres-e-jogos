@@ -1,4 +1,5 @@
 streamlit
 stremlit-lottie
-google-cloud-firestore
 streamlit-option-menu
+google-cloud-firestore
+google-auth
